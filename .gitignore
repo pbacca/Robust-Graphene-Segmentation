@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+*.pth
+
+# Datasets (Do not upload massive images)
+data/full_dataset/
+*.tif
+
+# Mac OS junk files
+.DS_Store
