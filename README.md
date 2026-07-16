@@ -41,12 +41,6 @@ By applying an optimized decision threshold (probability > 0.75) derived from st
 * **Systemic Area Bias (Signed Relative Error):** `-0.8%` 
 * **R² Correlation with Proxy GT:** `0.921`
 
-*(Include your Bland-Altman and Correlation plots here)*
-<div align="center">
-  <img src="results/area_correlation.png" alt="Area Correlation" width="45%">
-  <img src="results/bland_altman.png" alt="Bland Altman" width="45%">
-</div>
-
 ## ⚙️ Setup and Usage
 
 **1. Environment Installation**
