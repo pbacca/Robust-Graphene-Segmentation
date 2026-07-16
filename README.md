@@ -8,8 +8,8 @@ This repository implements a robust PyTorch-based U-Net architecture (ResNet18 e
 
 ## 🤝 Project Collaboration & Authorship
 This project is an interdisciplinary effort:
-* **Computer Vision & ML Pipeline:** [Your Name] (CS After-Degree, University of Calgary) - *Architecture design, custom loss formulation, bias calibration, and optimization.*
-* **Domain Expertise & Data Standard:** [Colleague's Name] (PhD Candidate, Chemical Engineering) - *Formulation of physical topological rules (viscosity clustering, fiber adherence) and ground-truth proxy generation.*
+* **Computer Vision & ML Pipeline:** Yue Liu (University of Calgary) - *Architecture design, custom loss formulation, bias calibration, and optimization.*
+* **Domain Expertise & Data Standard:** Yifan Cao (PhD Candidate, Chemical Engineering) - *Formulation of physical topological rules (viscosity clustering, fiber adherence) and ground-truth proxy generation.*
 
 ---
 
