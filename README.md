@@ -160,11 +160,10 @@ signed area bias. Reproduces the 0.75 threshold used above.
 ### 5. Inference
 
 ```bash
-python src/predict.py \
-    --checkpoint outputs/fold_0/best.pt \
-    --input path/to/image.png \
-    --threshold 0.75 \
-    --output prediction.png
+python diagnose_area.py \
+    --Generates out-of-fold predictions to evaluate systemic prediction bias vs.  \
+    --ground truth. Outputs coverage statistics, false-positive analysis on  \
+    --background fibers, and generates Bland-Altman and correlation plots \
 ```
 
 ---
