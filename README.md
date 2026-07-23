@@ -136,7 +136,7 @@ The full microscopy dataset is not redistributed here; contact the authors regar
 ### 3. Train
 
 ```bash
-python src/train.py \
+python src/pytorch_unet_cv.py \
     --data-dir data/ \
     --folds 5 \
     --epochs 50 \
